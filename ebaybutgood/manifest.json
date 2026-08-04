@@ -1,15 +1,23 @@
 {
-    "manifest_version":3,
-    "name":"ebaybutgood",
-    "version": "1.0",
-    "description": "maut ebay extension for easier filtering based on factor preferences",
-    "icons": {
-        "128": "icon128.png",
-        "48": "icon48.png",
-        "16": "icon16.png"
-    },
-    "action":{
-        "default_icon": "icon16.png",
-        "default_popup": "popup.html"
+  "manifest_version": 3,
+  "name": "ebaybutgood",
+  "version": "1.0",
+  "description": "Makes eBay filtering easier based on factor preferences.",
+
+  "permissions": ["tabs"],
+
+  "host_permissions": [
+    "https://*.ebay.com/*"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://*.ebay.com/*"],
+      "js": ["script.js"]
     }
+  ]
 }
