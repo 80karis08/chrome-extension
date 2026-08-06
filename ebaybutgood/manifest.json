@@ -4,7 +4,7 @@
   "version": "1.0",
   "description": "Makes eBay filtering easier based on factor preferences.",
 
-  "permissions": ["tabs"],
+  "permissions": ["tabs", "storage"],
 
   "host_permissions": [
     "https://*.ebay.com/*"
